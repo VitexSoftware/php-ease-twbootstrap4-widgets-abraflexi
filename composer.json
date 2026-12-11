@@ -10,6 +10,7 @@
     ],
     "license": "MIT",
     "require": {
+        "php": ">=8.2",
         "vitexsoftware/ease-twbootstrap4": "^1.12",
         "vitexsoftware/abraflexi-bricks": "^1.5"
     },

@@ -47,7 +47,7 @@ class StatusInfoBox extends \AbraFlexi\Company implements \Ease\Embedable {
     /**
      * Draw result
      */
-    public function draw() {
+    public function draw(): void {
         if ($this->connected()) {
             $myCompany = $this->getCompany();
             $return = new \Ease\TWB4\LinkButton($this->url . '/c/' . $myCompany,
